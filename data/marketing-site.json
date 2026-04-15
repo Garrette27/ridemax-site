@@ -1,0 +1,350 @@
+{
+  "siteNavigation": [
+    { "label": "Home", "href": "/" },
+    {
+      "label": "Products",
+      "href": "/products",
+      "items": [
+        { "label": "Tires", "href": "/products/tires" },
+        { "label": "Rims", "href": "/products/rims" },
+        { "label": "Accessories", "href": "/products/accessories" }
+      ]
+    },
+    { "label": "Careers", "href": "/careers" },
+    { "label": "Events & Awards", "href": "/events" },
+    { "label": "About Us", "href": "/about" }
+  ],
+  "homeBrowseCategories": [
+    {
+      "name": "Tires",
+      "description": "All-terrain, highway, mud, and performance-ready tire lines.",
+      "href": "/products/tires",
+      "icon": "tire"
+    },
+    {
+      "name": "Rims",
+      "description": "Statement wheel sets for daily builds and trail-focused rigs.",
+      "href": "/products/rims",
+      "icon": "rim"
+    },
+    {
+      "name": "Off-road",
+      "description": "Protection, lighting, and recovery gear for rougher routes.",
+      "href": "/products/accessories",
+      "icon": "trail"
+    },
+    {
+      "name": "Accessories",
+      "description": "Small upgrades that sharpen utility, comfort, and brand presence.",
+      "href": "/products/accessories",
+      "icon": "accessory"
+    },
+    {
+      "name": "Brake kits",
+      "description": "Stopping power packages for heavier loads and sharper confidence.",
+      "href": "/products/accessories",
+      "icon": "brake"
+    },
+    {
+      "name": "Suspension",
+      "description": "Lift, damping, and ride-control parts tuned for real use.",
+      "href": "/products/accessories",
+      "icon": "suspension"
+    }
+  ],
+  "productCategories": [
+    {
+      "slug": "tires",
+      "name": "Tires",
+      "shortLabel": "TR",
+      "href": "/products/tires",
+      "icon": "tire",
+      "eyebrow": "Grip that carries the build",
+      "description": "Browse tire families built for trail confidence, on-road comfort, and dependable durability.",
+      "heroDescription": "This section is ready for a future inventory API, but right now it works as a manual JSON-backed catalog with featured brands, use cases, and collection highlights.",
+      "highlights": [
+        "All-terrain and mud-terrain spotlights",
+        "Road-focused comfort options",
+        "Future-ready structure for size and stock filters"
+      ],
+      "lineup": [
+        {
+          "name": "Trail Command A/T",
+          "summary": "Balanced for mixed road use with quieter tread blocks and dependable shoulder bite.",
+          "tags": ["Daily Driver", "A/T", "16-20 in"]
+        },
+        {
+          "name": "Summit Ridge M/T",
+          "summary": "Aggressive void ratio for deeper mud, rock edges, and more assertive stance.",
+          "tags": ["Trail Build", "M/T", "17-22 in"]
+        },
+        {
+          "name": "Highway Touring HTX",
+          "summary": "Smooth highway manners for SUVs and pickups that spend more time on asphalt.",
+          "tags": ["Comfort", "H/T", "18-20 in"]
+        }
+      ]
+    },
+    {
+      "slug": "rims",
+      "name": "Rims",
+      "shortLabel": "RM",
+      "href": "/products/rims",
+      "icon": "rim",
+      "eyebrow": "Wheel styles with real presence",
+      "description": "Showcase clean fitment, bold finishes, and wheel personalities that help every vehicle stand out.",
+      "heroDescription": "The rim page is framed like a catalog today, with enough structure to later connect fitment data, finish variants, and pricing without redesigning the experience.",
+      "highlights": [
+        "Street, off-road, and premium wheel styles",
+        "Finish-driven brand storytelling",
+        "Expandable for future fitment matching"
+      ],
+      "lineup": [
+        {
+          "name": "Forge Six",
+          "summary": "Split-spoke design that keeps the profile light while staying visually strong.",
+          "tags": ["Matte Black", "18-22 in", "SUV"]
+        },
+        {
+          "name": "Trail Mesh",
+          "summary": "Beadlock-inspired face made for off-road builds and more rugged visual weight.",
+          "tags": ["Bronze", "17-20 in", "4x4"]
+        },
+        {
+          "name": "Street Halo",
+          "summary": "Polished multi-spoke option for cleaner street builds and premium brand pairings.",
+          "tags": ["Silver", "19-22 in", "Pickup"]
+        }
+      ]
+    },
+    {
+      "slug": "accessories",
+      "name": "Accessories",
+      "shortLabel": "AC",
+      "href": "/products/accessories",
+      "icon": "accessory",
+      "eyebrow": "Utility upgrades that finish the ride",
+      "description": "Add-ons for lighting, suspension, recovery, and cabin details that turn a good setup into a complete one.",
+      "heroDescription": "Accessories are grouped by purpose so the page still feels editorial, but the data model can later expand into a larger product library, promotions, and dealer availability.",
+      "highlights": [
+        "Lighting, suspension, and recovery collections",
+        "Marketing-first structure with room to scale",
+        "Supports future bundles and event campaigns"
+      ],
+      "lineup": [
+        {
+          "name": "Night Run Light Bar",
+          "summary": "Trail lighting package with clean mounting language and brighter night visibility.",
+          "tags": ["Lighting", "LED", "Front Bumper"]
+        },
+        {
+          "name": "Peak Control Coilover",
+          "summary": "Ride-height and damping upgrade for more controlled handling over rough surfaces.",
+          "tags": ["Suspension", "Lift", "Comfort"]
+        },
+        {
+          "name": "Recovery Ready Kit",
+          "summary": "Curated tow, traction, and storage setup built for more confident out-of-town runs.",
+          "tags": ["Recovery", "Trail", "Utility"]
+        }
+      ]
+    }
+  ],
+  "featuredBrands": [
+    "Fuel",
+    "BFGoodrich",
+    "Atlander",
+    "Arivo",
+    "ARB",
+    "Old Man Emu",
+    "Apollo",
+    "Work",
+    "Airpro",
+    "Wild Land",
+    "Wheel Pros"
+  ],
+  "brandSpotlights": [
+    {
+      "name": "Apollo Tyres",
+      "title": "Featured Brand of the Month",
+      "summary": "Dependable grip across road and trail setups, with a catalog built for high-traffic marketing campaigns.",
+      "href": "/products/tires"
+    },
+    {
+      "name": "BFGoodrich",
+      "title": "Off-road benchmark",
+      "summary": "Trail-proven tire families for drivers who want capability, heritage, and a stronger visual stance.",
+      "href": "/products/tires"
+    },
+    {
+      "name": "Profender",
+      "title": "Suspension authority",
+      "summary": "Shock and damping systems focused on stability, comfort, and real-world ride control.",
+      "href": "/products/accessories"
+    },
+    {
+      "name": "Michelin",
+      "title": "Road confidence",
+      "summary": "Premium road-focused tire options for smoother daily driving and consistent wet performance.",
+      "href": "/products/tires"
+    },
+    {
+      "name": "Rigid",
+      "title": "Lighting and trail visibility",
+      "summary": "Lighting upgrades that make night runs and outdoor events feel more premium and more practical.",
+      "href": "/products/accessories"
+    }
+  ],
+  "newsStories": [
+    {
+      "title": "Tire Bulge Explained",
+      "href": "/products/tires",
+      "summary": "Learn the common reasons behind tire bulging and how to catch early warning signs before they become expensive problems.",
+      "category": "Tire Care"
+    },
+    {
+      "title": "Next-Level Suspension",
+      "href": "/products/accessories",
+      "summary": "A closer look at ride-control upgrades that improve comfort, posture, and confidence on unpredictable roads.",
+      "category": "Suspension"
+    },
+    {
+      "title": "4 Reasons to Upgrade",
+      "href": "/products",
+      "summary": "See how smart modifications can improve capability, comfort, and daily usability for pickups and SUVs.",
+      "category": "Build Advice"
+    }
+  ],
+  "events": [
+    {
+      "title": "Ridemax Trail Meet South",
+      "href": "/events",
+      "date": "2026-04-25",
+      "location": "Nuvali, Laguna",
+      "summary": "A community ride day with trail-ready builds, product demos, and partner activations.",
+      "category": "Community Ride"
+    },
+    {
+      "title": "Apollo Grip Lab",
+      "href": "/events",
+      "date": "2026-06-07",
+      "location": "Clark, Pampanga",
+      "summary": "A marketing showcase for tire lines, fitment stories, and hands-on education for customers.",
+      "category": "Brand Event"
+    },
+    {
+      "title": "Bumper 2 Bumper Manila",
+      "href": "/events",
+      "date": "2026-12-13",
+      "location": "Pasay City",
+      "summary": "Big builds, louder energy, and one of the strongest off-road and aftermarket crowds in the city.",
+      "category": "Showcase"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Best Booth Experience",
+      "year": "2025",
+      "summary": "Recognized for a branded event setup that felt polished, interactive, and easy to explore."
+    },
+    {
+      "title": "Community Ride Partner",
+      "year": "2025",
+      "summary": "Awarded for consistent support of rider meetups, convoy routes, and local off-road communities."
+    },
+    {
+      "title": "Trail Ready Build Showcase",
+      "year": "2024",
+      "summary": "Selected for standout execution in a build showcase focused on capability and clean presentation."
+    }
+  ],
+  "companyStats": [
+    { "value": "11+", "label": "Brand partners featured" },
+    { "value": "3", "label": "Core product groups ready today" },
+    { "value": "JSON-first", "label": "Content source today" }
+  ],
+  "contactChannels": [
+    {
+      "label": "Email",
+      "value": "teamridemaxphilippines@gmail.com",
+      "href": "mailto:teamridemaxphilippines@gmail.com"
+    },
+    {
+      "label": "Facebook",
+      "value": "facebook.com/teamridemax",
+      "href": "https://facebook.com"
+    },
+    {
+      "label": "Instagram",
+      "value": "@teamridemax",
+      "href": "https://instagram.com"
+    },
+    {
+      "label": "TikTok",
+      "value": "@teamridemax",
+      "href": "https://tiktok.com"
+    }
+  ],
+  "shopLinks": [
+    { "label": "Lazada", "href": "#" },
+    { "label": "Shopee", "href": "#" },
+    { "label": "TikTok Shop", "href": "#" }
+  ],
+  "pageSummaries": [
+    {
+      "title": "Home",
+      "href": "/",
+      "summary": "Main Ridemax landing page with brand story, featured categories, news, and upcoming events.",
+      "keywords": ["homepage", "marketing", "landing", "ridemax"]
+    },
+    {
+      "title": "Products",
+      "href": "/products",
+      "summary": "Overview of tires, rims, and accessories with future-ready structure for a larger catalog.",
+      "keywords": ["catalog", "products", "tires", "rims", "accessories"]
+    },
+    {
+      "title": "Events & Awards",
+      "href": "/events",
+      "summary": "Upcoming community events, showroom activations, and awards that reinforce the Ridemax brand story.",
+      "keywords": ["calendar", "events", "awards", "meetups"]
+    },
+    {
+      "title": "About Us",
+      "href": "/about",
+      "summary": "Brand positioning, technical direction, and the longer-term platform plan.",
+      "keywords": ["about", "story", "mission", "brand"]
+    },
+    {
+      "title": "Careers",
+      "href": "/careers",
+      "summary": "Open roles and the kind of people Ridemax wants to bring into the team.",
+      "keywords": ["jobs", "careers", "hiring", "team"]
+    },
+    {
+      "title": "Admin",
+      "href": "/admin",
+      "summary": "Internal dashboard skeleton for content, API readiness, and the future PostgreSQL path.",
+      "keywords": ["admin", "dashboard", "internal", "ops"]
+    }
+  ],
+  "calendarSettings": {
+    "year": 2026,
+    "month": 4,
+    "todayIso": "2026-04-15"
+  },
+  "careerOpenings": [
+    {
+      "title": "Content & Community Lead",
+      "summary": "Own event coverage, product storytelling, and rider community content across the site and social channels."
+    },
+    {
+      "title": "Partnerships Coordinator",
+      "summary": "Help manage brand launches, dealer relationships, and campaign support for events and product spotlights."
+    },
+    {
+      "title": "Creative Marketing Designer",
+      "summary": "Turn new campaigns, category launches, and event promotions into striking visual assets and landing pages."
+    }
+  ]
+}

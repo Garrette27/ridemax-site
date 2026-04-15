@@ -1,0 +1,565 @@
+{
+  "navigation": [
+    { "label": "Home", "href": "/" },
+    {
+      "label": "Products",
+      "href": "/products",
+      "children": [
+        { "label": "Tires", "href": "/products/tires" },
+        { "label": "Rims", "href": "/products/rims" },
+        { "label": "Accessories", "href": "/products/accessories" }
+      ]
+    },
+    { "label": "Careers", "href": "/careers" },
+    {
+      "label": "Events and Awards",
+      "href": "/events-awards",
+      "children": [
+        { "label": "News", "href": "/news" },
+        { "label": "Events", "href": "/events" },
+        { "label": "Awards", "href": "/awards" }
+      ]
+    },
+    { "label": "About Us", "href": "/about" }
+  ],
+  "site": {
+    "siteName": "Ridemax Philippines",
+    "logoSrc": "/ridemax-mark.svg",
+    "searchPlaceholder": "Search...",
+    "footerDescription": "A custom Next.js, Tailwind, and PostgreSQL-ready marketing site inspired by the current Wix experience, with one shared content bundle prepared for admin and Supabase."
+  },
+  "contact": {
+    "address": "96-98 Matutum, Manresa, Quezon City, 1115 Metro Manila",
+    "phone": "+63 917 555 0148",
+    "email": "teamridemaxphilippines@gmail.com",
+    "mapQuery": "96-98 Matutum, Manresa, Quezon City, 1115 Metro Manila",
+    "intro": "Have a question or need more information? Get in touch with us and our team will be happy to assist you.",
+    "socials": [
+      { "platform": "facebook", "label": "Facebook", "href": "https://facebook.com" },
+      { "platform": "instagram", "label": "Instagram", "href": "https://instagram.com" },
+      { "platform": "linkedin", "label": "LinkedIn", "href": "https://linkedin.com" },
+      { "platform": "x", "label": "X", "href": "https://x.com" },
+      { "platform": "tiktok", "label": "TikTok", "href": "https://tiktok.com" },
+      { "platform": "youtube", "label": "YouTube", "href": "https://youtube.com" }
+    ],
+    "shops": [
+      { "label": "Shopee", "href": "https://shopee.ph" },
+      { "label": "Lazada", "href": "https://lazada.com.ph" },
+      { "label": "TikTok Shop", "href": "https://shop.tiktok.com" }
+    ]
+  },
+  "brands": [
+    { "label": "Fuel" },
+    { "label": "BFGoodrich" },
+    { "label": "Atlander" },
+    { "label": "Arivo" },
+    { "label": "ARB" },
+    { "label": "Apollo" },
+    { "label": "Work" },
+    { "label": "Airpro" },
+    { "label": "Wild Land" },
+    { "label": "Wheel Pros" },
+    { "label": "Rigid" },
+    { "label": "Michelin" }
+  ],
+  "home": {
+    "heroImage": {
+      "src": "https://static.wixstatic.com/media/2d031a_b711eb5b8fc6470e93fd0fe40e64ee12~mv2.jpg",
+      "alt": "Ridemax showroom hero"
+    },
+    "heroTitle": "EXCELLENCE IN EVERY RIDE",
+    "heroSummary": "This is where bold riders find their edge. Explore products, news, events, and career opportunities in a layout inspired by your current Wix site, now rebuilt on a custom Next.js stack.",
+    "browseTitle": "Browse By Category",
+    "browseSummary": "Browse tires, rims, and accessories with clean white cards and the same strong spacing rhythm as the reference site.",
+    "brandSpotlightTitle": "Featured Brand of the Month",
+    "brandSpotlightSummary": "Leader of top off-road brands across the Philippines.",
+    "whatsNewTitle": "What's New?",
+    "whatsNewSummary": "Catch up on the latest updates and exciting news right here.",
+    "upcomingEventsTitle": "Upcoming Events",
+    "upcomingEventsSummary": "Stay updated on the latest rides and upcoming gatherings."
+  },
+  "productsPage": {
+    "heroImage": {
+      "src": "https://static.wixstatic.com/media/2d031a_9592a62f4d0f46ce833c2e5eeebbf135~mv2.jpg",
+      "alt": "Ridemax products hero"
+    },
+    "title": "Our Products",
+    "summary": "Explore our collection of high-performance products designed for every rider, from top-tier tires and rims to off-road accessories and lifestyle add-ons."
+  },
+  "productCategories": [
+    {
+      "slug": "tires",
+      "name": "Tires",
+      "description": "Road, all-terrain, and aggressive off-road tire collections that match the strong category tiles from the reference layout.",
+      "heroTitle": "Tires That Grip Harder",
+      "heroSummary": "Browse tire lines that balance street comfort, off-road confidence, and premium presentation.",
+      "heroImage": {
+        "src": "https://static.wixstatic.com/media/2d031a_163529c45be34d1baa46781022b601f8~mv2.png/v1/fit/w_1440,h_810,q_90,enc_avif,quality_auto/2d031a_163529c45be34d1baa46781022b601f8~mv2.png",
+        "alt": "Tires category visual"
+      },
+      "featuredImage": "https://static.wixstatic.com/media/2d031a_163529c45be34d1baa46781022b601f8~mv2.png/v1/fit/w_960,h_540,q_90,enc_avif,quality_auto/2d031a_163529c45be34d1baa46781022b601f8~mv2.png",
+      "items": [
+        {
+          "id": "tire-1",
+          "title": "Trail Command A/T",
+          "summary": "Balanced for mixed road use with quieter tread blocks and dependable shoulder bite.",
+          "image": "https://static.wixstatic.com/media/2d031a_163529c45be34d1baa46781022b601f8~mv2.png/v1/fit/w_960,h_540,q_90,enc_avif,quality_auto/2d031a_163529c45be34d1baa46781022b601f8~mv2.png",
+          "tags": ["Daily Driver", "A/T", "16-20 in"]
+        },
+        {
+          "id": "tire-2",
+          "title": "Summit Ridge M/T",
+          "summary": "Aggressive void ratio for deeper mud, rock edges, and stronger trail stance.",
+          "image": "https://static.wixstatic.com/media/2d031a_17c5cf6c2ad14bba8a9f8471a6f77def~mv2.png/v1/fit/w_960,h_540,q_90,enc_avif,quality_auto/2d031a_17c5cf6c2ad14bba8a9f8471a6f77def~mv2.png",
+          "tags": ["Trail Build", "Mud Terrain", "17-22 in"]
+        },
+        {
+          "id": "tire-3",
+          "title": "Highway Touring HTX",
+          "summary": "Smooth highway manners for SUVs and pickups that spend more time on asphalt.",
+          "image": "https://static.wixstatic.com/media/2d031a_28036e2173a04d96b88f9fd8083ab1f3~mv2.png/v1/fit/w_960,h_540,q_90,enc_avif,quality_auto/2d031a_28036e2173a04d96b88f9fd8083ab1f3~mv2.png",
+          "tags": ["Comfort", "Highway", "18-20 in"]
+        }
+      ]
+    },
+    {
+      "slug": "rims",
+      "name": "Rims",
+      "description": "Bold wheel options for statement builds, premium street profiles, and cleaner off-road fitment.",
+      "heroTitle": "Rims With Presence",
+      "heroSummary": "Explore wheel styles that carry the same editorial feel as the Wix reference but with cleaner routing and admin-ready content.",
+      "heroImage": {
+        "src": "https://static.wixstatic.com/media/2d031a_4181d0f8f7c64880ade1b22458e23a67~mv2.png/v1/fit/w_1440,h_810,q_90,enc_avif,quality_auto/2d031a_4181d0f8f7c64880ade1b22458e23a67~mv2.png",
+        "alt": "Rims category visual"
+      },
+      "featuredImage": "https://static.wixstatic.com/media/2d031a_4181d0f8f7c64880ade1b22458e23a67~mv2.png/v1/fit/w_960,h_540,q_90,enc_avif,quality_auto/2d031a_4181d0f8f7c64880ade1b22458e23a67~mv2.png",
+      "items": [
+        {
+          "id": "rim-1",
+          "title": "Forge Six",
+          "summary": "Split-spoke design that keeps the profile light while staying visually strong.",
+          "image": "https://static.wixstatic.com/media/2d031a_4181d0f8f7c64880ade1b22458e23a67~mv2.png/v1/fit/w_960,h_540,q_90,enc_avif,quality_auto/2d031a_4181d0f8f7c64880ade1b22458e23a67~mv2.png",
+          "tags": ["Matte Black", "18-22 in", "SUV"]
+        },
+        {
+          "id": "rim-2",
+          "title": "Trail Mesh",
+          "summary": "Beadlock-inspired face made for off-road builds and more rugged visual weight.",
+          "image": "https://static.wixstatic.com/media/2d031a_4b2434479f4c4bb19e75b87c5d6b1942~mv2.png/v1/fit/w_960,h_540,q_90,enc_avif,quality_auto/2d031a_4b2434479f4c4bb19e75b87c5d6b1942~mv2.png",
+          "tags": ["Bronze", "17-20 in", "4x4"]
+        },
+        {
+          "id": "rim-3",
+          "title": "Street Halo",
+          "summary": "Polished multi-spoke option for cleaner street builds and premium brand pairings.",
+          "image": "https://static.wixstatic.com/media/2d031a_4dfd4e4b61fd465ea8f99ab5d163920b~mv2.png/v1/fit/w_960,h_540,q_90,enc_avif,quality_auto/2d031a_4dfd4e4b61fd465ea8f99ab5d163920b~mv2.png",
+          "tags": ["Silver", "19-22 in", "Pickup"]
+        }
+      ]
+    },
+    {
+      "slug": "accessories",
+      "name": "Accessories",
+      "description": "Off-road accessories, suspension, air fresheners, and lifestyle extras presented in a clean white grid.",
+      "heroTitle": "Accessories For The Full Build",
+      "heroSummary": "Add-ons for lighting, suspension, recovery, and brand-led finishing touches.",
+      "heroImage": {
+        "src": "https://static.wixstatic.com/media/2d031a_562f4a6f488c4658a734691885f575c6~mv2.png/v1/fit/w_1440,h_810,q_90,enc_avif,quality_auto/2d031a_562f4a6f488c4658a734691885f575c6~mv2.png",
+        "alt": "Accessories category visual"
+      },
+      "featuredImage": "https://static.wixstatic.com/media/2d031a_562f4a6f488c4658a734691885f575c6~mv2.png/v1/fit/w_960,h_540,q_90,enc_avif,quality_auto/2d031a_562f4a6f488c4658a734691885f575c6~mv2.png",
+      "items": [
+        {
+          "id": "acc-1",
+          "title": "Off-road Recovery Kit",
+          "summary": "Curated tow, traction, and storage setup built for more confident out-of-town runs.",
+          "image": "https://static.wixstatic.com/media/2d031a_562f4a6f488c4658a734691885f575c6~mv2.png/v1/fit/w_960,h_540,q_90,enc_avif,quality_auto/2d031a_562f4a6f488c4658a734691885f575c6~mv2.png",
+          "tags": ["Recovery", "Trail", "Utility"]
+        },
+        {
+          "id": "acc-2",
+          "title": "Peak Control Coilover",
+          "summary": "Ride-height and damping upgrade for more controlled handling over rough surfaces.",
+          "image": "https://static.wixstatic.com/media/2d031a_5c9efccb07364f299ee64fe91cb54c6b~mv2.png/v1/fit/w_960,h_540,q_90,enc_avif,quality_auto/2d031a_5c9efccb07364f299ee64fe91cb54c6b~mv2.png",
+          "tags": ["Suspension", "Lift", "Comfort"]
+        },
+        {
+          "id": "acc-3",
+          "title": "Signature Cabin Freshener",
+          "summary": "Small accessory, strong branding, and an easy fit for lifestyle merchandising.",
+          "image": "https://static.wixstatic.com/media/2d031a_3562ffe2ec5f4d28a663028829717722~mv2.png/v1/fill/w_566,h_450,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/1.png",
+          "tags": ["Lifestyle", "Interior", "Giftable"]
+        }
+      ]
+    }
+  ],
+  "careersPage": {
+    "heroTitle": "Drive Your Career Forward",
+    "heroSummary": "Every big journey starts with one step, take yours here.",
+    "galleryImages": [
+      "https://static.wixstatic.com/media/2d031a_159b76cd43da43d4ba76487bee702d7b~mv2.jpg/v1/fit/w_960,h_720,q_90,enc_avif,quality_auto/2d031a_159b76cd43da43d4ba76487bee702d7b~mv2.jpg",
+      "https://static.wixstatic.com/media/2d031a_260a0bd536c141a2a15b6af510a6e412~mv2.jpg/v1/fit/w_960,h_720,q_90,enc_avif,quality_auto/2d031a_260a0bd536c141a2a15b6af510a6e412~mv2.jpg",
+      "https://static.wixstatic.com/media/2d031a_52ee445ecb5e46e28cba69c50c87f169~mv2.jpg/v1/fit/w_960,h_720,q_90,enc_avif,quality_auto/2d031a_52ee445ecb5e46e28cba69c50c87f169~mv2.jpg",
+      "https://static.wixstatic.com/media/2d031a_59e0581c653a444d9d90b54ae5d2d3c9~mv2.jpg/v1/fit/w_960,h_720,q_90,enc_avif,quality_auto/2d031a_59e0581c653a444d9d90b54ae5d2d3c9~mv2.jpg",
+      "https://static.wixstatic.com/media/2d031a_d0b110091f104564a8dcccfdb9498cab~mv2.jpg/v1/fit/w_960,h_720,q_90,enc_avif,quality_auto/2d031a_d0b110091f104564a8dcccfdb9498cab~mv2.jpg",
+      "https://static.wixstatic.com/media/2d031a_be01dd9ea9564c23a7ef810db7c4e0ca~mv2.jpg/v1/crop/x_0,y_841,w_4672,h_6035/fill/w_998,h_1330,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Careers%20(1%20of%201).jpg"
+    ],
+    "whyJoinLabel": "Why Join Us",
+    "whyJoinTitle": "Fuel your passion with purpose",
+    "whyJoinAccent": "grow, create, and make an impact with us.",
+    "whyJoinCards": [
+      {
+        "title": "Drive Your Passion Forward",
+        "summary": "Turn your love for cars into a career that keeps you moving, whether you're on the road, behind the build, or crafting new ideas."
+      },
+      {
+        "title": "Empowered Team Culture",
+        "summary": "We celebrate wins, support each other through challenges, and create something bigger than ourselves."
+      },
+      {
+        "title": "Fuel Your Future",
+        "summary": "With opportunities to learn, lead, and grow, you'll build a career that is as dynamic and fast-paced as the world you love."
+      },
+      {
+        "title": "Shift Into A Career That Excites You",
+        "summary": "Experience a workplace that keeps your passion in high gear and values drive, curiosity, and ambition."
+      }
+    ],
+    "showcaseImage": "https://static.wixstatic.com/media/2d031a_be01dd9ea9564c23a7ef810db7c4e0ca~mv2.jpg/v1/crop/x_0,y_841,w_4672,h_6035/fill/w_998,h_1330,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Careers%20(1%20of%201).jpg",
+    "jobsIntro": "Join our team"
+  },
+  "departments": [
+    { "id": "dept-marketing", "slug": "marketing", "name": "Marketing", "published": true, "order": 1 },
+    { "id": "dept-finance", "slug": "finance-accounting", "name": "Finance and Accounting", "published": true, "order": 2 },
+    { "id": "dept-creative", "slug": "marketing-creative", "name": "Marketing/Creative", "published": true, "order": 3 },
+    { "id": "dept-tech", "slug": "technology", "name": "Technology", "published": true, "order": 4 },
+    { "id": "dept-biz", "slug": "business-admin", "name": "Business and Admin", "published": true, "order": 5 }
+  ],
+  "jobs": [
+    {
+      "id": "job-creative-marketing-designer",
+      "slug": "creative-marketing-designer",
+      "departmentSlug": "marketing-creative",
+      "title": "Creative Marketing Designer",
+      "location": "Quezon City, Metro Manila",
+      "type": "Full Time",
+      "summary": "Turn campaigns, category launches, and event promotions into striking visual assets and landing pages.",
+      "description": "Lead layout development for campaigns, design story-driven visuals for product launches, and support the website, social, and event marketing pipeline.",
+      "published": true,
+      "featured": true,
+      "order": 1
+    },
+    {
+      "id": "job-content-community-lead",
+      "slug": "content-community-lead",
+      "departmentSlug": "marketing",
+      "title": "Content and Community Lead",
+      "location": "Quezon City, Metro Manila",
+      "type": "Full Time",
+      "summary": "Own event coverage, product storytelling, and rider community content across the site and social channels.",
+      "description": "Plan editorial calendars, cover upcoming events, coordinate with partner brands, and keep the Ridemax voice sharp across web and social.",
+      "published": true,
+      "featured": true,
+      "order": 2
+    },
+    {
+      "id": "job-finance-officer",
+      "slug": "finance-officer",
+      "departmentSlug": "finance-accounting",
+      "title": "Finance Officer",
+      "location": "Quezon City, Metro Manila",
+      "type": "Full Time",
+      "summary": "Support reporting, reconciliations, and fast-moving operational finance for a growing automotive brand.",
+      "description": "Own daily finance workflows, reporting accuracy, and coordination with the wider business and admin teams.",
+      "published": true,
+      "featured": false,
+      "order": 3
+    },
+    {
+      "id": "job-web-operations-specialist",
+      "slug": "web-operations-specialist",
+      "departmentSlug": "technology",
+      "title": "Web Operations Specialist",
+      "location": "Hybrid | Quezon City",
+      "type": "Full Time",
+      "summary": "Manage website updates, content publishing, landing pages, and admin operations across the marketing platform.",
+      "description": "Maintain public pages, coordinate with marketing for releases, and help grow the internal admin and reporting workflows.",
+      "published": true,
+      "featured": false,
+      "order": 4
+    }
+  ],
+  "aboutPage": {
+    "heroImage": {
+      "src": "https://static.wixstatic.com/media/2d031a_9592a62f4d0f46ce833c2e5eeebbf135~mv2.jpg",
+      "alt": "Ridemax about hero"
+    },
+    "title": "About Team Ridemax",
+    "summary": "A white, content-led about page with bold headings, direct brand copy, a configurable contact block, and a map section above the brown footer exactly where the reference site places it.",
+    "storyCards": [
+      {
+        "title": "Built Around Riders",
+        "summary": "Ridemax brings product knowledge, brand partnerships, and community events together in one place for off-road and lifestyle enthusiasts."
+      },
+      {
+        "title": "Marketing Meets Utility",
+        "summary": "The platform is designed to look premium while staying practical for updates, job publishing, event visibility, and contact management."
+      },
+      {
+        "title": "Prepared For Admin And Database Growth",
+        "summary": "The public UI and admin share one content contract so you can move from local editing to Supabase-backed operations without redesigning the site."
+      }
+    ]
+  },
+  "eventsAwardsPage": {
+    "heroImage": {
+      "src": "https://static.wixstatic.com/media/a3c153_3592f141741849e8b2cb99afa8e3a412~mv2.jpg",
+      "alt": "Events and awards hero"
+    },
+    "title": "Events and Awards",
+    "summary": "A clean white alternating layout with image and copy swapping sides for each project, just like the reference page."
+  },
+  "projectFeatures": [
+    {
+      "id": "project-1",
+      "numberLabel": "01",
+      "title": "Bumper 2 Bumper Manila",
+      "summary": "A feature story for one of the biggest upcoming community showcases, paired with full event details and a live countdown page.",
+      "image": "https://static.wixstatic.com/media/2d031a_cbbf1a4eb316482d885d1b7e9973323f~mv2.jpg",
+      "href": "/events/bumper-2-bumper-manila",
+      "published": true,
+      "order": 1
+    },
+    {
+      "id": "project-2",
+      "numberLabel": "02",
+      "title": "Latest Product News",
+      "summary": "Fresh category stories, educational content, and campaign updates that mirror the white editorial blocks from the Wix pages.",
+      "image": "https://static.wixstatic.com/media/a3c153_6f27754e06844d62a1708b316797fc08~mv2.jpg",
+      "href": "/news",
+      "published": true,
+      "order": 2
+    },
+    {
+      "id": "project-3",
+      "numberLabel": "03",
+      "title": "Community Recognition",
+      "summary": "Awards and milestones are surfaced with the same alternating visual rhythm so the page feels consistent from top to bottom.",
+      "image": "https://static.wixstatic.com/media/a3c153_3592f141741849e8b2cb99afa8e3a412~mv2.jpg",
+      "href": "/awards",
+      "published": true,
+      "order": 3
+    },
+    {
+      "id": "project-4",
+      "numberLabel": "04",
+      "title": "Upcoming Event Calendar",
+      "summary": "Highlights, cards, and detail links stay ordered so the first event shown on the page can be managed from admin.",
+      "image": "https://static.wixstatic.com/media/2d031a_e1b6e3a158524ca38a41a16946cc009c~mv2.jpg",
+      "href": "/events",
+      "published": true,
+      "order": 4
+    }
+  ],
+  "newsPage": {
+    "heroImage": {
+      "src": "https://static.wixstatic.com/media/2d031a_b711eb5b8fc6470e93fd0fe40e64ee12~mv2.jpg",
+      "alt": "News hero"
+    },
+    "title": "News",
+    "summary": "Latest updates, category stories, and educational content."
+  },
+  "newsItems": [
+    {
+      "id": "news-1",
+      "slug": "tire-bulge-explained",
+      "title": "Tire Bulge Explained",
+      "excerpt": "Learn the common reasons behind tire bulging and how to spot it early.",
+      "summary": "Learn the common reasons behind tire bulging and how to spot early warning signs before they become expensive problems.",
+      "image": "https://static.wixstatic.com/media/2d031a_163529c45be34d1baa46781022b601f8~mv2.png/v1/fit/w_960,h_540,q_90,enc_avif,quality_auto/2d031a_163529c45be34d1baa46781022b601f8~mv2.png",
+      "published": true,
+      "featured": true,
+      "order": 1
+    },
+    {
+      "id": "news-2",
+      "slug": "next-level-suspension",
+      "title": "Next-Level Suspension",
+      "excerpt": "Get a first look at the improved suspension built to elevate ride comfort.",
+      "summary": "A closer look at ride-control upgrades that improve comfort, posture, and confidence on unpredictable roads.",
+      "image": "https://static.wixstatic.com/media/2d031a_5c9efccb07364f299ee64fe91cb54c6b~mv2.png/v1/fit/w_960,h_540,q_90,enc_avif,quality_auto/2d031a_5c9efccb07364f299ee64fe91cb54c6b~mv2.png",
+      "published": true,
+      "featured": true,
+      "order": 2
+    },
+    {
+      "id": "news-3",
+      "slug": "four-reasons-to-upgrade",
+      "title": "4 Reasons to Upgrade",
+      "excerpt": "Learn how customizing your pickup or SUV can enhance capability.",
+      "summary": "See how smart modifications can improve capability, comfort, and daily usability for pickups and SUVs.",
+      "image": "https://static.wixstatic.com/media/2d031a_4dfd4e4b61fd465ea8f99ab5d163920b~mv2.png/v1/fit/w_960,h_540,q_90,enc_avif,quality_auto/2d031a_4dfd4e4b61fd465ea8f99ab5d163920b~mv2.png",
+      "published": true,
+      "featured": true,
+      "order": 3
+    }
+  ],
+  "eventsPage": {
+    "heroImage": {
+      "src": "https://static.wixstatic.com/media/2d031a_e1b6e3a158524ca38a41a16946cc009c~mv2.jpg",
+      "alt": "Events hero"
+    },
+    "title": "Upcoming Events",
+    "summary": "Get ready for upcoming events! From big meetups to local rides, here's what's on the horizon."
+  },
+  "events": [
+    {
+      "id": "event-1",
+      "slug": "bumper-2-bumper-manila",
+      "title": "Bumper 2 Bumper Manila",
+      "teaserDate": "Sat, Dec 13 | Pasay City",
+      "location": "Pasay City",
+      "venue": "GXQJ+P46, Pasay City, Metro Manila, Philippines",
+      "startAt": "2026-12-13T14:00:00+08:00",
+      "endAt": "2026-12-13T22:00:00+08:00",
+      "summary": "B2B Manila is almost here, bigger rides, louder energy, and the best car culture in the city.",
+      "description": "For updates, visit their Facebook page: b2bcarshow. See you there!",
+      "image": "https://static.wixstatic.com/media/2d031a_cbbf1a4eb316482d885d1b7e9973323f~mv2.jpg",
+      "detailImage": "https://static.wixstatic.com/media/2d031a_cbbf1a4eb316482d885d1b7e9973323f~mv2.jpg",
+      "published": true,
+      "featured": true,
+      "order": 1,
+      "shareLinks": {
+        "facebook": "https://facebook.com",
+        "x": "https://x.com",
+        "linkedin": "https://linkedin.com"
+      }
+    },
+    {
+      "id": "event-2",
+      "slug": "apollo-grip-lab",
+      "title": "Apollo Grip Lab",
+      "teaserDate": "Sat, Jun 07 | Clark, Pampanga",
+      "location": "Clark, Pampanga",
+      "venue": "Clark Freeport, Pampanga",
+      "startAt": "2026-06-07T10:00:00+08:00",
+      "endAt": "2026-06-07T18:00:00+08:00",
+      "summary": "A marketing showcase for tire lines, fitment stories, and hands-on education for customers.",
+      "description": "Expect demos, brand talk sessions, and curated builds centered around road and off-road grip.",
+      "image": "https://static.wixstatic.com/media/2d031a_17c5cf6c2ad14bba8a9f8471a6f77def~mv2.png/v1/fit/w_960,h_540,q_90,enc_avif,quality_auto/2d031a_17c5cf6c2ad14bba8a9f8471a6f77def~mv2.png",
+      "detailImage": "https://static.wixstatic.com/media/2d031a_17c5cf6c2ad14bba8a9f8471a6f77def~mv2.png/v1/fit/w_960,h_540,q_90,enc_avif,quality_auto/2d031a_17c5cf6c2ad14bba8a9f8471a6f77def~mv2.png",
+      "published": true,
+      "featured": false,
+      "order": 2,
+      "shareLinks": {
+        "facebook": "https://facebook.com",
+        "x": "https://x.com",
+        "linkedin": "https://linkedin.com"
+      }
+    },
+    {
+      "id": "event-3",
+      "slug": "ridemax-trail-meet-south",
+      "title": "Ridemax Trail Meet South",
+      "teaserDate": "Sat, Apr 25 | Nuvali, Laguna",
+      "location": "Nuvali, Laguna",
+      "venue": "Nuvali Trails, Laguna",
+      "startAt": "2026-04-25T09:00:00+08:00",
+      "endAt": "2026-04-25T17:00:00+08:00",
+      "summary": "A community ride day with trail-ready builds, partner activations, and product demos.",
+      "description": "A lighter community-first event with convoy stories, product displays, and photo moments throughout the day.",
+      "image": "https://static.wixstatic.com/media/2d031a_28036e2173a04d96b88f9fd8083ab1f3~mv2.png/v1/fit/w_960,h_540,q_90,enc_avif,quality_auto/2d031a_28036e2173a04d96b88f9fd8083ab1f3~mv2.png",
+      "detailImage": "https://static.wixstatic.com/media/2d031a_28036e2173a04d96b88f9fd8083ab1f3~mv2.png/v1/fit/w_960,h_540,q_90,enc_avif,quality_auto/2d031a_28036e2173a04d96b88f9fd8083ab1f3~mv2.png",
+      "published": true,
+      "featured": false,
+      "order": 3,
+      "shareLinks": {
+        "facebook": "https://facebook.com",
+        "x": "https://x.com",
+        "linkedin": "https://linkedin.com"
+      }
+    }
+  ],
+  "awardsPage": {
+    "heroImage": {
+      "src": "https://static.wixstatic.com/media/a3c153_6f27754e06844d62a1708b316797fc08~mv2.jpg",
+      "alt": "Awards hero"
+    },
+    "title": "Awards",
+    "summary": "Recognition that reinforces the Ridemax brand story."
+  },
+  "awards": [
+    {
+      "id": "award-1",
+      "slug": "best-booth-experience-2025",
+      "year": "2025",
+      "title": "Best Booth Experience",
+      "summary": "Recognized for a branded event setup that felt polished, interactive, and easy to explore.",
+      "image": "https://static.wixstatic.com/media/a3c153_3592f141741849e8b2cb99afa8e3a412~mv2.jpg",
+      "published": true,
+      "order": 1
+    },
+    {
+      "id": "award-2",
+      "slug": "community-ride-partner-2025",
+      "year": "2025",
+      "title": "Community Ride Partner",
+      "summary": "Awarded for consistent support of rider meetups, convoy routes, and local off-road communities.",
+      "image": "https://static.wixstatic.com/media/a3c153_6f27754e06844d62a1708b316797fc08~mv2.jpg",
+      "published": true,
+      "order": 2
+    },
+    {
+      "id": "award-3",
+      "slug": "trail-ready-build-showcase-2024",
+      "year": "2024",
+      "title": "Trail Ready Build Showcase",
+      "summary": "Selected for standout execution in a build showcase focused on capability and clean presentation.",
+      "image": "https://static.wixstatic.com/media/a3c153_3592f141741849e8b2cb99afa8e3a412~mv2.jpg",
+      "published": true,
+      "order": 3
+    }
+  ],
+  "adminOptions": [
+    {
+      "title": "Custom Next.js Admin",
+      "summary": "Recommended. You keep the exact UI, route logic, and workflow control instead of shaping the project around a third-party CMS."
+    },
+    {
+      "title": "Supabase Studio",
+      "summary": "Fastest operational fallback for raw content and table editing while the custom admin continues to mature."
+    },
+    {
+      "title": "Hybrid Admin",
+      "summary": "Use the custom dashboard for content managers and Supabase Studio only for technical admins or emergency data fixes."
+    }
+  ],
+  "databaseOptions": [
+    {
+      "title": "Supabase JSON Bundle",
+      "summary": "Recommended initial database path. One jsonb bundle stores the full marketing/admin content model with very little app-side complexity."
+    },
+    {
+      "title": "Normalized PostgreSQL Tables",
+      "summary": "Best when reporting, cross-linking, and multi-user workflows get more complex, especially for jobs, events, and future inventory."
+    },
+    {
+      "title": "Supabase + Local Fallback",
+      "summary": "The current implementation supports local JSON while you prepare credentials and production tables."
+    }
+  ],
+  "securityOptions": [
+    {
+      "title": "Admin Password Gate",
+      "summary": "A lightweight environment-based gate protects the admin editor and mutation APIs now."
+    },
+    {
+      "title": "Supabase Auth Roles",
+      "summary": "Best long-term choice. Add authenticated admin roles and RLS for stronger protection and auditability."
+    },
+    {
+      "title": "Published-Only Public Search",
+      "summary": "Job search and event visibility only expose published records so drafts and hidden content stay private."
+    }
+  ]
+}
